@@ -2,7 +2,7 @@
 
 **`Desenvolvedor FullStack`**
 
-Tenho 22 anos, natural de Ribeirão Preto/SP descendente de japonês 🇯🇵, apaixonado por tecnologia, estudante de Engenharia de Software e desenvolvedor full stack focado em resultados e soluções práticas 🚀".
+Tenho 22 anos, natural de Ribeirão Preto/SP, apaixonado por tecnologia, estudante de Engenharia de Software e desenvolvedor full stack focado em resultados e soluções práticas 🚀".
 
 <p align="left">
     <a href="https://www.google.com/maps/place/Ribeir%C3%A3o+Preto,+SP/data=!4m2!3m1!1s0x94b9bf1d68acc21d:0x37b8ee0abedeea39?sa=X&ved=1t:242&ictx=111">
