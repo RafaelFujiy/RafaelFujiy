@@ -9,10 +9,8 @@
 ### 🚀 Sobre mim
 
 - 🎓 Cursando **Análise e Desenvolvimento de Sistemas** (UNIP, Ribeirão Preto - SP)
-- 💻 Seguindo a trilha **Full Stack** do [curso.dev](https://curso.dev)
 - 🌱 Aprofundando conhecimentos em **JavaScript, Node.js e React**
 - 🔭 Aplicando na prática com projetos pessoais e estudo contínuo de algoritmos e lógica de programação
-- 📫 Aberto a conversas sobre desenvolvimento, estágio e oportunidades na área
 
 ---
 
@@ -26,17 +24,6 @@
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="left">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=RafaelFujiy&show_icons=true&theme=default&hide_border=true&count_private=true&cache_seconds=1800" alt="Estatísticas do GitHub"/>
-</p>
-<p align="left">
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RafaelFujiy&layout=compact&hide_border=true&theme=default&cache_seconds=1800" alt="Linguagens mais usadas"/>
 </p>
 
 ---
