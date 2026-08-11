@@ -1,15 +1,19 @@
 <h1 align="left">Olá, tudo bem? 👋</h1>
 
 <p align="left">
-  Desenvolvedor <b>Full Stack</b> — construindo aplicações web com <b>JavaScript</b>, <b>Node.js</b> e <b>React</b>.
+  Desenvolvedor <b>Full Stack</b> em formação — construindo aplicações web com <b>JavaScript</b>, <b>Node.js</b> e <b>React</b>.
 </p>
 
 ---
+
 ### 🚀 Sobre mim
 
 - 🎓 Cursando **Análise e Desenvolvimento de Sistemas** (UNIP, Ribeirão Preto - SP)
+- 💻 Seguindo a trilha **Full Stack** do [curso.dev](https://curso.dev)
 - 🌱 Aprofundando conhecimentos em **JavaScript, Node.js e React**
 - 🔭 Aplicando na prática com projetos pessoais e estudo contínuo de algoritmos e lógica de programação
+- 📫 Aberto a conversas sobre desenvolvimento, estágio e oportunidades na área
+
 ---
 
 ### 🛠️ Stack
@@ -29,12 +33,16 @@
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats"/>
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&hide_border=true&theme=default" alt="Top Languages"/>
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=RafaelFujiy&show_icons=true&theme=default&hide_border=true&count_private=true&cache_seconds=1800" alt="Estatísticas do GitHub"/>
+</p>
+<p align="left">
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RafaelFujiy&layout=compact&hide_border=true&theme=default&cache_seconds=1800" alt="Linguagens mais usadas"/>
 </p>
 
 ---
 
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=SEU_USUARIO&style=flat-square&color=grey" alt="Profile views"/>
+  <a href="https://github.com/RafaelFujiy">
+    <img src="https://img.shields.io/github/followers/RafaelFujiy?label=Follow&style=social" alt="GitHub followers"/>
+  </a>
 </p>
