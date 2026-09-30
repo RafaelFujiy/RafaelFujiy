@@ -1,21 +1,12 @@
 <h1 align="center">Rafael Fujiy</h1>
 
 <p align="center">
-  Software Engineer · Estudante de Análise e Desenvolvimento de Sistemas<br>
-  Backend · Full Stack
+  Software Engineer ·   Backend · Full Stack<br>
 </p>
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="420" alt="Coding"/>
 </p>
-
----
-
-### Sobre mim
-
-Software Engineer e estudante de Análise e Desenvolvimento de Sistemas. Atuo no desenvolvimento de sistemas web, com foco em backend e full stack, aplicando IA generativa no fluxo de desenvolvimento para ganhar produtividade e qualidade nas entregas.
-
-- Ribeirão Preto, SP · Brasil
 
 ---
 
