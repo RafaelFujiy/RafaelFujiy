@@ -27,7 +27,7 @@ const rafael = {
 
 </td>
 <td valign="middle">
-  <img src="https://github.com/user-attachments/assets/8468d735-f960-4e94-9908-15e784481fd1" width="440" alt="Pixel art"/>
+  <img src="https://github.com/user-attachments/assets/8468d735-f960-4e94-9908-15e784481fd1" width="280" alt="Pixel art"/>
 </td>
 </tr>
 </table>
@@ -37,11 +37,11 @@ const rafael = {
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="JavaScript" title="JavaScript"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="Node.js" title="Node.js"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="30" alt="NestJS" title="NestJS"/>&nbsp;
-  <img src="https://cdn.simpleicons.org/express/000000#gh-light-mode-only" height="30" alt="Express" title="Express"/><img src="https://cdn.simpleicons.org/express/ffffff#gh-dark-mode-only" height="30" alt="Express" title="Express"/>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/express/ffffff"/><img src="https://cdn.simpleicons.org/express/000000" height="30" alt="Express" title="Express"/></picture>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="React" title="React"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="Next.js" title="Next.js"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="30" alt="Tailwind CSS" title="Tailwind CSS"/>&nbsp;
-  <img src="https://cdn.simpleicons.org/prisma/000000#gh-light-mode-only" height="30" alt="Prisma" title="Prisma"/><img src="https://cdn.simpleicons.org/prisma/ffffff#gh-dark-mode-only" height="30" alt="Prisma" title="Prisma"/>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/prisma/ffffff"/><img src="https://cdn.simpleicons.org/prisma/000000" height="30" alt="Prisma" title="Prisma"/></picture>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="PostgreSQL" title="PostgreSQL"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="MySQL" title="MySQL"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="30" alt="Jest" title="Jest"/>&nbsp;
