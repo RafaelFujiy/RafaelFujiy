@@ -1,57 +1,31 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=D97757&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Rafael+Fujiy;Software+Engineer;Backend+%26+Full+Stack+Developer;Building+with+Node.js%2C+NestJS+%26+React" alt="Typing SVG"/>
-</p>
+<img src="assets/header.svg" width="100%" alt="Rafael Fujiy, Software Engineer. Tests: ships production systems end to end in TypeScript; keeps the store selling when the back office is down; never lets a late event overwrite newer data; writes the decision down before writing the code; names every test after the business rule it protects."/>
 
-<table align="center">
-<tr>
-<td valign="middle">
+Before I wrote software, I spent two years reading 80-page public tender notices to decide whether a company could bid. Now I build the systems behind a business: the store, the back office, the queue between them, and the tests that let me change any of it on a Friday.
 
-```ts
-const rafael = {
-  role: "Software Engineer",
-  focus: ["Backend", "Full Stack"],
-  location: "Ribeirão Preto, BR",
+## What I'm building
 
-  experiencedWith: {
-    languages: ["TypeScript", "JavaScript", "HTML", "CSS"],
-    backend:   ["Node.js", "NestJS", "Express", "Prisma"],
-    frontend:  ["React", "Next.js", "Tailwind CSS"],
-    databases: ["PostgreSQL", "MySQL"],
-    testing:   ["Jest", "Vitest"],
-    tools:     ["Git", "Docker", "Postman", "Vercel"],
-  },
+### FATO · e-commerce for surgical instruments
+<sub>private · first sale planned for December 2026</sub>
 
-  generativeAI: ["Claude", "Claude Code", "Codex"],
-};
-```
+A store built from scratch, replacing a legacy back office one module at a time instead of stopping everything for a rewrite.
 
-</td>
-<td valign="middle">
-  <img src="https://github.com/user-attachments/assets/8468d735-f960-4e94-9908-15e784481fd1" width="280" alt="Pixel art"/>
-</td>
-</tr>
-</table>
+<img src="assets/fato-architecture.svg" width="100%" alt="Back office publishes events to RabbitMQ; the store API consumes them and serves the storefront; one PostgreSQL instance with a schema per service; Docker on a VPS behind Cloudflare."/>
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="TypeScript" title="TypeScript"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="JavaScript" title="JavaScript"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="Node.js" title="Node.js"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" height="30" alt="NestJS" title="NestJS"/>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/express/ffffff"/><img src="https://cdn.simpleicons.org/express/000000" height="30" alt="Express" title="Express"/></picture>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="React" title="React"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="Next.js" title="Next.js"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="30" alt="Tailwind CSS" title="Tailwind CSS"/>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/prisma/ffffff"/><img src="https://cdn.simpleicons.org/prisma/000000" height="30" alt="Prisma" title="Prisma"/></picture>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="PostgreSQL" title="PostgreSQL"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="MySQL" title="MySQL"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" height="30" alt="Jest" title="Jest"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitest/vitest-original.svg" height="30" alt="Vitest" title="Vitest"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="Docker" title="Docker"/>&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="Git" title="Git"/>&nbsp;
-  <img src="https://cdn.simpleicons.org/claude/D97757" height="30" alt="Claude" title="Claude"/>&nbsp;
-</p>
+- **The back office can go down and the store keeps selling.** Services talk through RabbitMQ, not direct calls; events wait in the queue until the consumer is back.
+- **Queues don't guarantee order.** Every product carries a revision number, and the store only writes what is newer than what it already has.
+- **~1,000 tests in the store alone.** Unit tests named after business rules, Playwright against real Postgres, RabbitMQ and mail in Docker, k6 for load, and mutation testing to check that the tests actually catch bugs.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/rafael-fujiy-106a65358"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:youremail@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+### Radar de Licitações · the tool I wished I had
+<sub>private · MVP planned for February 2027</sub>
+
+Pulls public tenders from PNCP every day, reads the PDF notices with AI and tells a small business which ones are worth bidding on, citing the page where each answer comes from.
+
+`Next.js` `Fastify` `PostgreSQL + pgvector` `Redis + BullMQ` `Vercel AI SDK` `Testcontainers`
+
+## Toolbox
+
+<img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,express,prisma,react,nextjs,astro,tailwind,postgres,redis,rabbitmq,vitest,jest,docker,githubactions,cloudflare,linux&perline=9" alt="TypeScript, Node.js, NestJS, Express, Prisma, React, Next.js, Astro, Tailwind CSS, PostgreSQL, Redis, RabbitMQ, Vitest, Jest, Docker, GitHub Actions, Cloudflare, Linux"/>
+
+## Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/rafael-fujiy-106a65358) · Ribeirão Preto, Brazil

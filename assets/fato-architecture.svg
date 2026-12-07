@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="250" viewBox="0 0 840 250" role="img" aria-label="FATO architecture: back office publishes events to RabbitMQ, the store API consumes them and serves the storefront; one PostgreSQL with a schema per service">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; fill: #e6edf3; }
+    .name { font-size: 14px; font-weight: 700; }
+    .tech { font-size: 12px; fill: #7d8590; }
+    .evt { font-size: 11px; fill: #3fb950; }
+    .label { font-size: 11px; fill: #7d8590; letter-spacing: 1px; }
+    .box { fill: #161b22; stroke: #30363d; }
+    .queue { fill: #161b22; stroke: #3fb950; }
+    .wire { stroke: #30363d; stroke-width: 2; fill: none; }
+    .db { stroke: #30363d; stroke-dasharray: 3 4; stroke-width: 1.5; fill: none; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="839" height="249" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <text x="24" y="30" class="label">FATO · EVENT-DRIVEN E-COMMERCE</text>
+
+  <!-- services -->
+  <rect x="24" y="56" width="170" height="64" rx="8" class="box"/>
+  <text x="109" y="84" text-anchor="middle" class="name">Back office</text>
+  <text x="109" y="104" text-anchor="middle" class="tech">Next.js</text>
+
+  <rect x="232" y="56" width="170" height="64" rx="8" class="queue"/>
+  <text x="317" y="84" text-anchor="middle" class="name">RabbitMQ</text>
+  <text x="317" y="104" text-anchor="middle" class="tech">outbox · retries</text>
+
+  <rect x="440" y="56" width="170" height="64" rx="8" class="box"/>
+  <text x="525" y="84" text-anchor="middle" class="name">Store API</text>
+  <text x="525" y="104" text-anchor="middle" class="tech">NestJS</text>
+
+  <rect x="648" y="56" width="168" height="64" rx="8" class="box"/>
+  <text x="732" y="84" text-anchor="middle" class="name">Storefront</text>
+  <text x="732" y="104" text-anchor="middle" class="tech">Astro + React</text>
+
+  <!-- wires -->
+  <path id="w1" d="M194 88 H232" class="wire"/>
+  <path id="w2" d="M402 88 H440" class="wire"/>
+  <path d="M610 88 H648" class="wire"/>
+
+  <!-- event travelling -->
+  <path id="flow" d="M194 88 H440" fill="none"/>
+  <circle r="5" fill="#3fb950">
+    <animateMotion dur="2.4s" repeatCount="indefinite" keyPoints="0;0.15;0.85;1" keyTimes="0;0.2;0.8;1" calcMode="linear"><mpath href="#flow"/></animateMotion>
+  </circle>
+  <text x="317" y="46" text-anchor="middle" class="evt">product.updated · rev 42</text>
+
+  <!-- database -->
+  <path d="M109 120 V170" class="db"/>
+  <path d="M525 120 V170" class="db"/>
+  <rect x="24" y="170" width="586" height="56" rx="8" class="box"/>
+  <text x="44" y="196" class="name">PostgreSQL</text>
+  <text x="44" y="214" class="tech">one instance, one schema per service</text>
+  <rect x="360" y="182" width="110" height="32" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <text x="415" y="203" text-anchor="middle" class="tech">backoffice</text>
+  <rect x="482" y="182" width="110" height="32" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <text x="537" y="203" text-anchor="middle" class="tech">store</text>
+
+  <!-- infra -->
+  <rect x="648" y="170" width="168" height="56" rx="8" fill="none" stroke="#30363d" stroke-dasharray="4 4"/>
+  <text x="732" y="196" text-anchor="middle" class="name">Docker · VPS</text>
+  <text x="732" y="214" text-anchor="middle" class="tech">behind Cloudflare</text>
+</svg>
