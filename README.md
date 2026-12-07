@@ -28,4 +28,4 @@ Pulls public tenders from PNCP every day, reads the PDF notices with AI and tell
 
 ## Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/rafael-fujiy-106a65358) · Ribeirão Preto, Brazil
+[LinkedIn](https://www.linkedin.com/in/rafael-fujiy-106a65358) · [rafaelfujiysp@gmail.com](mailto:rafaelfujiysp@gmail.com) · Ribeirão Preto, Brazil
