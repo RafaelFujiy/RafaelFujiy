@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Rafael Fujiy, Desenvolvedor Full Stack com foco em back-end, Ribeirão Preto, SP. Leva o sistema do problema ao deploy em TypeScript; mantém a loja no ar quando o backoffice cai; não deixa evento atrasado apagar dado mais novo; registra a decisão antes de escrever o código; dá a cada teste o nome da regra que ele protege."/>
+<img src="assets/cabecalho.svg" width="100%" alt="Rafael Fujiy, Desenvolvedor Full Stack com foco em back-end, Ribeirão Preto, SP. Leva o sistema do problema ao deploy em TypeScript; mantém a loja no ar quando o backoffice cai; não deixa evento atrasado apagar dado mais novo; registra a decisão antes de escrever o código; dá a cada teste o nome da regra que ele protege."/>
 
 Desenvolvedor Full Stack com foco em **back-end e arquitetura**. Construo APIs REST, sistemas integrados por eventos e interfaces em React e Next.js, do levantamento do problema ao deploy. Antes de programar, trabalhei com licitações e na área comercial, e é daí que vem a facilidade para transformar regra de negócio em software.
 
@@ -7,7 +7,7 @@ Desenvolvedor Full Stack com foco em **back-end e arquitetura**. Construo APIs R
 ### FATO Instrumentos Cirúrgicos · backoffice e e-commerce
 <sub>código privado</sub>
 
-<img src="assets/fato-architecture.svg" width="100%" alt="Backoffice em Next.js e API da loja em NestJS trocam eventos pelo RabbitMQ; a API atende a loja em Astro e React; um PostgreSQL com um schema por serviço; Docker em VPS com Nginx e CI/CD."/>
+<img src="assets/fato-arquitetura.svg" width="100%" alt="Backoffice em Next.js e API da loja em NestJS trocam eventos pelo RabbitMQ; a API atende a loja em Astro e React; um PostgreSQL com um schema por serviço; Docker em VPS com Nginx e CI/CD."/>
 
 - **Backoffice:** reúne preços de cerca de 4.300 produtos, orçamentos, clientes e separação de pedidos. Montar um orçamento passou de cerca de 1 hora para menos de 10 minutos.
 - **E-commerce:** API em NestJS organizada por domínios e loja em Astro e React, com os dados de cada cliente isolados por Row Level Security.
