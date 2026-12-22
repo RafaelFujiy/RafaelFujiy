@@ -1,31 +1,38 @@
-<img src="assets/header.svg" width="100%" alt="Rafael Fujiy, Software Engineer. Tests: ships production systems end to end in TypeScript; keeps the store selling when the back office is down; never lets a late event overwrite newer data; writes the decision down before writing the code; names every test after the business rule it protects."/>
+<img src="assets/header.svg" width="100%" alt="Rafael Fujiy, Desenvolvedor Full Stack com foco em back-end, Ribeirão Preto, SP. Leva o sistema do problema ao deploy em TypeScript; mantém a loja no ar quando o backoffice cai; não deixa evento atrasado apagar dado mais novo; registra a decisão antes de escrever o código; dá a cada teste o nome da regra que ele protege."/>
 
-Before I wrote software, I spent two years reading 80-page public tender notices to decide whether a company could bid. Now I build the systems behind a business: the store, the back office, the queue between them, and the tests that let me change any of it on a Friday.
+Desenvolvedor Full Stack com foco em **back-end e arquitetura**. Construo APIs REST, sistemas integrados por eventos e interfaces em React e Next.js, do levantamento do problema ao deploy. Antes de programar, trabalhei com licitações e na área comercial, e é daí que vem a facilidade para transformar regra de negócio em software.
 
-## What I'm building
+## Projetos em destaque
 
-### FATO · e-commerce for surgical instruments
-<sub>private · first sale planned for December 2026</sub>
+### FATO Instrumentos Cirúrgicos · backoffice e e-commerce
+<sub>código privado</sub>
 
-A store built from scratch, replacing a legacy back office one module at a time instead of stopping everything for a rewrite.
+<img src="assets/fato-architecture.svg" width="100%" alt="Backoffice em Next.js e API da loja em NestJS trocam eventos pelo RabbitMQ; a API atende a loja em Astro e React; um PostgreSQL com um schema por serviço; Docker em VPS com Nginx e CI/CD."/>
 
-<img src="assets/fato-architecture.svg" width="100%" alt="Back office publishes events to RabbitMQ; the store API consumes them and serves the storefront; one PostgreSQL instance with a schema per service; Docker on a VPS behind Cloudflare."/>
+- **Backoffice:** reúne preços de cerca de 4.300 produtos, orçamentos, clientes e separação de pedidos. Montar um orçamento passou de cerca de 1 hora para menos de 10 minutos.
+- **E-commerce:** API em NestJS organizada por domínios e loja em Astro e React, com os dados de cada cliente isolados por Row Level Security.
+- **Integração por eventos:** RabbitMQ com transactional outbox/inbox. Se um sistema cair, o evento espera na fila e não é processado duas vezes.
+- **Pagamentos:** Pix e cartão com 3DS pelo Mercado Pago, com webhook assinado e conciliação.
 
-- **The back office can go down and the store keeps selling.** Services talk through RabbitMQ, not direct calls; events wait in the queue until the consumer is back.
-- **Queues don't guarantee order.** Every product carries a revision number, and the store only writes what is newer than what it already has.
-- **~1,000 tests in the store alone.** Unit tests named after business rules, Playwright against real Postgres, RabbitMQ and mail in Docker, k6 for load, and mutation testing to check that the tests actually catch bugs.
+`TypeScript` `NestJS` `Next.js` `Astro` `PostgreSQL` `Prisma` `RabbitMQ` `Redis` `Docker`
 
-### Radar de Licitações · the tool I wished I had
-<sub>private · MVP planned for February 2027</sub>
+### SaaS para licitantes com IA
+<sub>projeto próprio · código privado</sub>
 
-Pulls public tenders from PNCP every day, reads the PDF notices with AI and tells a small business which ones are worth bidding on, citing the page where each answer comes from.
+Empresas que vendem ao governo perdem horas lendo editais para descobrir se vale a pena participar. A plataforma reúne os editais publicados no PNCP, lê os documentos com IA e responde às perguntas do licitante sobre prazos, itens e exigências.
 
-`Next.js` `Fastify` `PostgreSQL + pgvector` `Redis + BullMQ` `Vercel AI SDK` `Testcontainers`
+### Código aberto
 
-## Toolbox
+| Projeto | O que é | Tecnologias |
+|---|---|---|
+| [SIGPR](https://github.com/RafaelFujiy/pim4-fujiy-sigpr) | Apontamento de produção e rastreabilidade de lotes | C, SQL Server, MongoDB, Docker |
+| [E-Logística](https://github.com/RafaelFujiy/elogistica-system) | API e painel para rastreamento de entregas | TypeScript, Node.js, React, Docker |
+| [Painel de Encomendas](https://github.com/RafaelFujiy/painel-encomendas) | Cadastro e acompanhamento de encomendas | TypeScript, Express, React, PostgreSQL |
 
-<img src="https://skillicons.dev/icons?i=ts,nodejs,nestjs,express,prisma,react,nextjs,astro,tailwind,postgres,redis,rabbitmq,vitest,jest,docker,githubactions,cloudflare,linux&perline=9" alt="TypeScript, Node.js, NestJS, Express, Prisma, React, Next.js, Astro, Tailwind CSS, PostgreSQL, Redis, RabbitMQ, Vitest, Jest, Docker, GitHub Actions, Cloudflare, Linux"/>
+## Tecnologias
 
-## Get in touch
+<img src="https://skillicons.dev/icons?i=ts,js,python,c,nodejs,nestjs,express,prisma,react,nextjs,astro,tailwind,postgres,redis,rabbitmq,mongodb,docker,nginx,linux,githubactions,cloudflare,vitest&perline=11" alt="TypeScript, JavaScript, Python, C, Node.js, NestJS, Express, Prisma, React, Next.js, Astro, Tailwind CSS, PostgreSQL, Redis, RabbitMQ, MongoDB, Docker, Nginx, Linux, GitHub Actions, Cloudflare, Vitest"/>
 
-[LinkedIn](https://www.linkedin.com/in/rafael-fujiy-106a65358) · [rafaelfujiysp@gmail.com](mailto:rafaelfujiysp@gmail.com) · Ribeirão Preto, Brazil
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/rafael-fujiy-106a65358) · [rafaelfujiysp@gmail.com](mailto:rafaelfujiysp@gmail.com) · Ribeirão Preto, SP
